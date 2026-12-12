@@ -12,7 +12,7 @@ elif age<16 :
 elif matricule in etudiant :
     print("la matricule saisie existe deja ")
 
-print("========================================"
+print("========================================")
 print("GESTION DES ETUDIANTS")
 print("========================================")
 print("1. Ajouter un étudiant")
