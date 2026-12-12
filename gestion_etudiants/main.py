@@ -1,4 +1,4 @@
-etudiant={}
+
 matricule=input("Saisissez la matricule de l'etudiant: ")
 nom=input("Saisissez son nom: ")
 prenom=input("son prenom: ")
