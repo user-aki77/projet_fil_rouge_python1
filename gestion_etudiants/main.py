@@ -11,3 +11,16 @@ elif age<16 :
     print("L'age que vous avez saisi est inferieur a 16 ")
 elif matricule in etudiant :
     print("la matricule saisie existe deja ")
+
+print("========================================"
+print("GESTION DES ETUDIANTS")
+print("========================================")
+print("1. Ajouter un étudiant")
+print("2. Afficher les étudiants")
+print("3. Rechercher un étudiant")
+print("4. Enregistrer les notes")
+print("5. Afficher le bulletin d'un étudiant")
+print("6. Afficher les statistiques")
+print("7. Quitter")
+print("========================================")
+choix=input("Votre choix :")
