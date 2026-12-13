@@ -4,6 +4,7 @@ nom=input("Saisissez son nom: ")
 prenom=input("son prenom: ")
 age=input(int("son age: "))
 filiere=input("sa filiere: ")
+
 if (age >=16)and(matricule not in etudiant):
     print("Enregistrement reussi!")
     print(f"l'etudiant {nom} {prénom} avec la matricule {matricule} est enregistré !)
@@ -24,3 +25,5 @@ print("6. Afficher les statistiques")
 print("7. Quitter")
 print("========================================")
 choix=input("Votre choix :")
+if choix = 1 :
+    
