@@ -45,6 +45,26 @@ while choix != "7":
 
     if choix == "1":
         ajouter_etudiant()
+    elif choix == "2":
+        for etudiant in etudiants:
+            print(etudiant[nom],etudiant[prenom])
+    
+    elif choix == "3" :
+        matricule_recherche=input("Saisissez la matricule de l'etudiant recherché:")
+        c_recherche= False
+        for etudiant in etudiants :
+            if etudiant[matricule]==c_recherche:
+                print
+            else :
+                print( "L'etudiant n'existe pas!")
+            
+    elif choix== "4":
+        
+    elif choix== "5":
+    
+    elif choix== "6":
+    
+        
     elif choix == "7":
         print("Au revoir !")
     else:
