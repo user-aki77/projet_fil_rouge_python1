@@ -288,9 +288,7 @@ def statistiques_classe(etudiants):
     print("=" * 34)
 
 
-# Question 16 : fonction lambda
-moyenne_trois = lambda a, b, c: (a + b + c) / 3
-print(round(moyenne_trois(15, 12, 16), 2))   # test : affiche 14.33
+  
 
 
 # Programme principal
