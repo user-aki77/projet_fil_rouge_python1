@@ -60,4 +60,4 @@ def generer_bulletin(etudiants):
         print("=" * 34)
 
 moyenne_trois = lambda a, b, c: (a + b + c) / 3
-print(round(moyenne_trois(15, 12, 16), 2))
+
